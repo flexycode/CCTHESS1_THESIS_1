@@ -1,0 +1,63 @@
+# ==============================================================================
+# ALTFLEX — Artificial Ledger Thesis 2 Repository .gitignore
+# Protects PII, signed academic forms, raw datasets, secrets, and build artifacts
+# ==============================================================================
+
+# --- Sensitive Academic Documents, Signed Forms & Internal Evaluations ---
+docs/panelist-remarks/
+docs/adviser-remarks/
+docs/manuscript/*.pdf
+confluence-agile/
+confluence-agile/Member Tracker Thesis 2 (Artificial Ledger).xlsx
+~$*.xlsx
+~$*.docx
+*Rubrics*.pdf
+*Recommendation*.pdf
+*Contract*.pdf
+*Approval*.pdf
+
+# --- Environment Variables, Secrets & Credentials ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# --- Private / Raw Datasets & Large Model Artifacts ---
+ml-engineering/data/private/
+ml-engineering/data/raw/*.csv
+ml-engineering/artifacts/*.pkl
+ml-engineering/artifacts/*.joblib
+ml-engineering/artifacts/*.json
+ml-engineering/outputs/*
+!ml-engineering/outputs/.gitkeep
+
+# --- Python, Jupyter & Testing ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# --- Node / TypeScript / Next.js ---
+node_modules/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
